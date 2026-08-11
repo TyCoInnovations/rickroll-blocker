@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Rickroll Blocker",
+  "version": "1.0.0",
+  "description": "Blocks known Rickroll URLs and redirects to an internal success page.",
+  "permissions": ["webNavigation", "tabs", "storage"],
+  "host_permissions": ["*://www.youtube.com/*", "*://youtu.be/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Rickroll Blocker"
+  }
+}
