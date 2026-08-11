@@ -9,7 +9,7 @@ link.addEventListener("click", async (event) => {
 
   if (!confirmed) {
     confirmed = true;
-    link.textContent = "are you sure?";
+    link.textContent = "are you sure? (click again to confirm)";
     return;
   }
 
